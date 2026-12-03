@@ -79,6 +79,13 @@ OWNERS = {
     'tests/test_llamacpp_translation.py': ('test_http_translation',),
     'requirements-stt.txt': ('test_pipeline', 'test_media_limits', 'test_jobs'),
     'requirements-mlx.txt': TRANSLATION_TESTS + ('test_lora_conversion',),
+    'scripts/build_glossary.py': ('test_build_glossary',),
+    'scripts/estimate_cost.py': ('test_cost_estimate',),
+    'data/api_prices.json': ('test_cost_estimate',),
+    # bench/는 벤치마크 실행·분석 보조 스크립트로 서비스 코드가 아니어서 연결할 단위 테스트가 없다.
+    'bench/analyze.py': (),
+    'bench/analyze_v2.py': (),
+    'bench/compare_api.py': (),
 }
 
 
